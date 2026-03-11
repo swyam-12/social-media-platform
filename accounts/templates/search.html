@@ -1,0 +1,12 @@
+<h2>Search Users</h2>
+
+<form method="GET">
+    <input type="text" name="q" placeholder="Search username">
+    <button type="submit">Search</button>
+</form>
+
+<ul>
+{% for user in results %}
+    <li>{{ user.username }}</li>
+{% endfor %}
+</ul>
