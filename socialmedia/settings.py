@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-bs^_5v6m=n*4cjrnv3hrj$ac+t$$=awpq9vfkua42fbv(ho_=b
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = ["social-media-platform-production-2fcb.up.railway.app"]
 
 
 # Application definition
@@ -129,4 +129,6 @@ AUTH_USER_MODEL = 'accounts.User'
 LOGIN_REDIRECT_URL = '/'
 LOGOUT_REDIRECT_URL = '/login/'
 ASGI_APPLICATION = "socialmedia.asgi.application"
-
+CSRF_TRUSTED_ORIGINS = [
+    "https://social-media-platform-production-2fcb.up.railway.app"
+]
